@@ -1,0 +1,5 @@
+/home/pc156/Projects/first-repo/cpp/snake-game/build/CMakeFiles/QtSnakeGame.dir
+/home/pc156/Projects/first-repo/cpp/snake-game/build/CMakeFiles/edit_cache.dir
+/home/pc156/Projects/first-repo/cpp/snake-game/build/CMakeFiles/rebuild_cache.dir
+/home/pc156/Projects/first-repo/cpp/snake-game/build/CMakeFiles/QtSnakeGame_autogen_timestamp_deps.dir
+/home/pc156/Projects/first-repo/cpp/snake-game/build/CMakeFiles/QtSnakeGame_autogen.dir

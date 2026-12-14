@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/pc156/Projects/first-repo/cpp/snake-game/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/pc156/Projects/first-repo/cpp/snake-game/build/QtSnakeGame_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -std=gnu++17 -o CMakeFiles/QtSnakeGame.dir/QtSnakeGame_autogen/mocs_compilation.cpp.o -c /home/pc156/Projects/first-repo/cpp/snake-game/build/QtSnakeGame_autogen/mocs_compilation.cpp",
+  "file": "/home/pc156/Projects/first-repo/cpp/snake-game/build/QtSnakeGame_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/QtSnakeGame.dir/QtSnakeGame_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/pc156/Projects/first-repo/cpp/snake-game/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/pc156/Projects/first-repo/cpp/snake-game/build/QtSnakeGame_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -std=gnu++17 -o CMakeFiles/QtSnakeGame.dir/main.cpp.o -c /home/pc156/Projects/first-repo/cpp/snake-game/main.cpp",
+  "file": "/home/pc156/Projects/first-repo/cpp/snake-game/main.cpp",
+  "output": "CMakeFiles/QtSnakeGame.dir/main.cpp.o"
+},
+{
+  "directory": "/home/pc156/Projects/first-repo/cpp/snake-game/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/pc156/Projects/first-repo/cpp/snake-game/build/QtSnakeGame_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib64/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -std=gnu++17 -o CMakeFiles/QtSnakeGame.dir/snakegame.cpp.o -c /home/pc156/Projects/first-repo/cpp/snake-game/snakegame.cpp",
+  "file": "/home/pc156/Projects/first-repo/cpp/snake-game/snakegame.cpp",
+  "output": "CMakeFiles/QtSnakeGame.dir/snakegame.cpp.o"
+}
+]
