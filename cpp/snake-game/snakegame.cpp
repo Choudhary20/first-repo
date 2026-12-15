@@ -30,6 +30,7 @@ void SnakeGame::resetGame()
     direction = Qt::Key_Right;
     newDirection = direction;
     gameOver = false;
+    paused = false;
     score = 0;
     placeFood();
     updateScore();
@@ -54,7 +55,7 @@ void SnakeGame::updateScore()
 
 void SnakeGame::gameLoop()
 {
-    if (gameOver)
+    if (gameOver || paused)
         return;
 
     direction = newDirection;
@@ -109,6 +110,12 @@ void SnakeGame::keyPressEvent(QKeyEvent *event)
         return;
     }
 
+    if (event->key() == Qt::Key_P && !gameOver)
+    {
+        paused = !paused;
+        return;
+    }
+
     if ((event->key() == Qt::Key_Up && direction != Qt::Key_Down) ||
         (event->key() == Qt::Key_Down && direction != Qt::Key_Up) ||
         (event->key() == Qt::Key_Left && direction != Qt::Key_Right) ||
@@ -142,5 +149,11 @@ void SnakeGame::paintEvent(QPaintEvent *)
         painter.setPen(Qt::white);
         painter.setFont(QFont("Arial", 24, QFont::Bold));
         painter.drawText(rect(), Qt::AlignCenter, "Game Over!\nPress R to Restart");
+    }
+    else if (paused)
+    {
+        painter.setPen(Qt::white);
+        painter.setFont(QFont("Arial", 24, QFont::Bold));
+        painter.drawText(rect(), Qt::AlignCenter, "Paused\nPress P to Resume");
     }
 }

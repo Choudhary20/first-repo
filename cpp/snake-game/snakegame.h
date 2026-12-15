@@ -32,6 +32,7 @@ private:
     int newDirection;
     int score;
     bool gameOver;
+    bool paused;
     QTimer *timer;
     QLabel *scoreLabel;
 };
