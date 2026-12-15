@@ -1,6 +1,6 @@
-# 🐍 Qt Snake Game (C++)
+# Qt Snake Game in C++ 🐍
 
-A classic, cross-platform Snake game built in C++ using **Qt 6** and **CMake**. Tested and built on Fedora Linux, and ready to compile on **Windows**, **macOS**, and **Linux**.
+I built this game as my first few programs in C++ using **Qt 6** and **CMake**. Tested and built on Fedora Linux, and ready to compile on **Windows**, **macOS** as well.
 
 ---
 
@@ -73,6 +73,14 @@ brew install cmake qt@6
      ```powershell
      .\build\QtSnakeGame.exe
      ```
+
+---
+
+## 🎬 Gameplay Preview
+
+Watch the game in action (0:02–0:13):
+
+[![Gameplay](gameplay.mp4)](gameplay.mp4)
 
 ---
 

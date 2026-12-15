@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+134a7da55e16ffb478ee2dbebfff2606 CMakeFiles/QtSnakeGame_autogen
+52b397546e5d21e79c3f9a0dccc520f2 QtSnakeGame_autogen/timestamp
