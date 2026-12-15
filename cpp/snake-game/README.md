@@ -8,6 +8,7 @@ I built this game as my first few programs in C++ using **Qt 6** and **CMake**. 
 
 - **Arrow Keys** (`↑` `↓` `←` `→`): Move the snake
 - **`R` Key**: Restart after Game Over
+- **`P` Key**: Pause/Resume game
 
 ---
 
