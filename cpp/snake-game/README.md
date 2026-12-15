@@ -76,14 +76,6 @@ brew install cmake qt@6
 
 ---
 
-## 🎬 Gameplay Preview
-
-Watch the game in action (0:02–0:13):
-
-[![Gameplay](gameplay.mp4)](gameplay.mp4)
-
----
-
 ## 📁 Project Files
 
 ```text
